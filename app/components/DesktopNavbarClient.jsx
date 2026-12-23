@@ -27,9 +27,9 @@ export default function DesktopNavbarClient({ collections }) {
   );
 
   return (
-    <div className="px-[100px] py-6 flex items-center justify-between">
+    <div className="px-[100px] py-6 flex items-center justify-between bg-white">
       <div className="flex gap-[40px] items-center">
-        <h1 className="font-cormorant text-3xl font-semibold uppercase tracking-[0.18em] text-black">
+        <h1 className="font-cormorant text-3xl font-bold uppercase tracking-[0.18em] text-black">
           Hemly
         </h1>
 

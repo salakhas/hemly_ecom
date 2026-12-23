@@ -12,6 +12,8 @@
   --font-mono: var(--font-geist-mono);
   --font-inter: var(--next-inter), ui-sans-serif, system-ui, sans-serif;
   --font-cormorant: var(--next-cormorant), serif;
+  --font-montserrat: var(--next-montserrat), ui-sans-serif, system-ui,
+    sans-serif;
   --color-gray94: #f0f0f0;
 }
 
