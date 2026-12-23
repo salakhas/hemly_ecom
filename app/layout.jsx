@@ -1,4 +1,10 @@
-import { Geist, Geist_Mono, Inter, Cormorant_Garamond, Montserrat } from "next/font/google";
+import {
+  Geist,
+  Geist_Mono,
+  Inter,
+  Cormorant_Garamond,
+  Montserrat,
+} from "next/font/google";
 import "./globals.css";
 
 const geistSans = Geist({

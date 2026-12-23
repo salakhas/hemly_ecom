@@ -43,8 +43,24 @@ const DesktopHomepageComponent = () => {
         alt="Two models wearing black denim jackets and white hoodies"
         width={560}
         height={663}
-        priority
-        className="h-auto w-full max-w-[420px] md:max-w-[560px] absolute top-[90px] right-[10px]"
+        preload
+        className="h-auto w-full max-w-[420px] md:max-w-[560px] absolute top-[40px] right-[50px]"
+      />
+      <Image
+        src="/BlackStar.png"
+        alt="A black star"
+        width={104}
+        height={104}
+        preload
+        className="absolute top-[121px] right-[5%]"
+      />
+      <Image
+        src="/BlackStar.png"
+        alt="A smaller black star"
+        width={56}
+        height={56}
+        preload
+        className="absolute top-[300px] right-[35%]"
       />
     </div>
   );

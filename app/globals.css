@@ -38,3 +38,14 @@ input::-ms-reveal {
   -webkit-appearance: none;
   appearance: none;
 }
+
+@keyframes search-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
